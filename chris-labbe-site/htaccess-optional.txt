@@ -1,0 +1,5 @@
+# Save as .htaccess in the web root ONLY after SSL is working
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+ErrorDocument 404 /404.html
