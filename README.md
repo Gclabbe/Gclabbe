@@ -1,106 +1,59 @@
-# @Gclabbe
-## 📫 How to reach me
-* chris-github@sunshinelobby.com
-* 720 864 1012 
+# Chris Labbe
 
-# 👀 I’m interested in Machine Learning / AI / Robotics / Computer Vision
-## ... I have worked in all of these techs
-### Current focuses @ Vivun
-#### Advanced NLG on Foundation models
-   * Lead for Prompt Engineering and prompt management
-   * Technical prompts leveraging model outputs to generate human expressive explanations
-   * Integration of guardrails-ai
-   * Prompt analysis through Weights & Biases (wandb.ai)
-   * RLHF system established through Arize (arize.ai)
-#### NLP for Calendar Event management
-   * BERT modeling
-   * Domain rules
-   * Cosine Similarity
-   * TF/IDF
-   * XGBoost
-#### Time series assessment of historical activities
-   * Segmented Random Forest
-   * Structured and novel methods for assessing model fitness
-   * Bayesian data framework (older version)
-#### MLOps development and restructure
-* Productized solution for Fargate ECS w/ Step Functions
-* Structured process for mass training on Sagemaker Training
-* Advanced visualizations using Plotly Dash
-* Graduated to visualization and reporting on Weights & Biases (wandb.io)
-* Adopted Arize for visualization of production model performance (arize.ai)
-* Developing full MLOps solution on Sagemaker & Bedrock utilizing MetaFlow
-### Previous jobs
-* CV -- [Scuba Steve](https://github.com/Gclabbe/scuba_steve)
-    * Human-assisted rapid annotation
-      * Pixellib
-      * MaskRCNN on Tensorflow
-      * DeepMask / SharpMask on PyTorch
-      * Dash web app
-    * Identify hands entering equipment during operation
-    * Flare operational status
-    * Robocar - hobby project to get autonomous car around a track
-* Predictive Maintenance
-    * Oil pump behavior monitoring and tagging
-    * Oil and Gas equipment downtime and PHM
-* Robotics
-    * minor degree in Controls Theory
-    * first eight years of career was micro-robotics ... digital controls theory
-* ML @ Seagate
-    * Sr. Director of Corporate Division for ML & DS
-        * Managed through CRISP-DM
-        * Co-developed internal DS University
-        * Lead ML over 14 data scientist
-    * Sr. Director of Asia-wide team developing AI Failure Analysis of Hard Disk Drives
-        * Massive Random Forest project to analyze 3M+ returned drives per quarter
-        * Enabled finding true primary issues vs. "most recently returned."
-        * Led to a significant reduction in quality control assessment
-        * Ultimately reduced FA staff from 600 to 350
-    * 90-day report on forecast problems reduced to 3 days
+**Hands-on AI leader: from first prototype to production, and the teams to run it.**
 
-## 🌱 I’m currently learning
+Denver, CO | [LinkedIn](https://www.linkedin.com/in/gclabbe)
 
-* University of Texas Austin - MSAI - ECD May 2025
-    * Reinforcement Learning -- in progress
-    * Natural Language Processing -- in progress
-* Fourth Brain AI building with LLM - completed May 2023
-* Fourth Brain AI program on MLE - completed Oct 2021
-    * Regressions
-    * Neural Networks
-    * Capstone: automated annotation and training with unknown objects in images
-* University of Colorado MS in Data Science - stopped to transfer to UT Austin program
-    * Courses completed
-        * Ethics in DS
-        * Basics in HPC
-        * Algorithms
+I have spent my career taking machine learning and AI from concept to production, and I still build. I lead strategy and teams, and I read the code, design the pipelines, and tune the prompts myself. I have done it across continents, including years living and leading in Asia. My work spans computer vision, predictive maintenance, NLP, generative AI, MLOps, and edge/IoT systems.
 
-## Background
+## Leadership track record
 
-* Years overseas running multi-country division
-    * Worldwide ownership for Global Failure Analysis Strategic Planning
-    * 7 campuses in Thailand, China, Malaysia, Korea, Singapore
-    * Two years living in China, two years living in Thailand
-    * WW Customer Service ... constant contact with key customers
-    * WW Failure Analysis ... leadership for all 12 campuses
-    * Massive project using Random Forest
-    * Increased visibility to critical problems by 100%+++
-        * Reduced staffing from 600 - 350 over three years
-        
-* Before that, many leadership roles.  Key skills
-    * Project management
-    * Firmware/software delivery (SCRUM / Agile)
-    * Firmware task awareness/development
-    * Multi-team collaboration
-    * Strategic alignment between divisions
+- **G10X** (2025-2026): Global Head of Technology, AI Strategy & Transformation. Set the AI-first strategy, directed a 15-person AI team, and delivered 30+ AI solutions. Led AI adoption for 200+ people and helped write the company's first AI Governance Policy with Legal.
+- **Vivun** (2021-2023): Team Lead, ML & AI. Productized GenAI solutions on GPT-4 and AWS, and rebuilt a natural language generation system that reached over 80% customer satisfaction.
+- **Sundance Energy** (2020-2021): Sr. Data Scientist. Led the SCADA-to-AWS migration and designed a Jetson Nano IoT system across 400 wells (estimated ~$3M/yr in savings).
+- **Seagate** (2011-2018): Sr. Director. One of three leaders who built a new worldwide data science division (team of 45, 40+ projects in three years). Co-inventor on three U.S. patents, including a multi-sensor edge computing system.
+- **Periodic Brewing** (2014-2020): Co-founder. Raised $700K in Series B financing, cut operating costs 25%, and grew distribution 40%.
 
-## 🌱 I have learned
-* Torch -- UT Austin NLP
-* Tensorflow2 -- Deeplearning.ai
-* John's Hopkin's -- Data Science in R
-* Stanford DS -- Machine Learning in Octave (Matlab)
-* Business Management -- Harvard Business School
-* Six Sigma Black Belt
-* Problem Solving & Decision Making -- Kepneger-Tregoe
-* Telecommunications -- BSEE
-* Controls Theory -- sub-degree during BSEE
+## International leadership
 
+I have led globally, on the ground and across time zones.
 
+- **Multi-country team leadership:** Led a team across 7 Asian countries and the US, owning worldwide failure analysis strategy and customer service contact with key customers, with leadership across 12 campuses.
+- **Lived and worked abroad:** Two years in China and two years in Thailand, running the operation in person.
+- **Change at scale:** Unified and aligned processes across sites and streamlined the organization from 600 to 350 people through data science integration.
+- **Global build-out:** Hired and led a worldwide data science division of 45 at Seagate, and later directed a distributed AI team at G10X that included experts embedded across other teams.
+- **Cross-border delivery:** At G10X, ran AI engineering and delivery with partners across time zones.
+
+## Where I have built hands-on
+
+| Area | What I have worked with |
+|---|---|
+| **Generative AI & NLG** | Prompt engineering and management, guardrails-ai, GPT-4, Bedrock, RLHF feedback loops, prompt analysis in Weights & Biases |
+| **NLP** | BERT / RoBERTa, TF-IDF, cosine similarity, XGBoost, calendar-event understanding |
+| **Computer vision** | OpenCV, TensorFlow, Mask R-CNN, DeepMask/SharpMask, human-assisted rapid annotation, operator-behavior monitoring |
+| **Predictive maintenance** | Oil-pump behavior tagging, equipment downtime and prognostic health, downhole card analysis |
+| **Time series & classical ML** | Segmented Random Forest, Bayesian frameworks, Random Forest failure analysis across 3M+ drives per quarter |
+| **MLOps** | AWS Step Functions, Fargate/ECS, SageMaker, Metaflow, Arize, Plotly Dash |
+| **Edge & robotics** | Jetson Nano, thermal imaging (MLX90640), digital controls theory, early career in micro-robotics |
+| **AI governance** | Policy development, training on exceptions, responsible-AI practice |
+
+## Selected results
+
+- Cut unscheduled production shutdowns 20% with computer vision, adding $10M+ in output.
+- Reduced a 90-day forecast problem report to 3 days.
+- Moved Seagate from worst to first in Enterprise Customer Experience by cutting quality-alert response from 10 days to under 24 hours.
+- Cut an automated fermentation-control system from $8K to under $500 per facility.
+
+## Learning
+
+- M.S. in Artificial Intelligence, University of Texas at Austin (expected Dec 2026)
+- Six Sigma Black Belt; Harvard Business School Leadership for Directors certification
+
+## Featured projects
+
+- [ut-msaio](https://github.com/gclabbe/ut-msaio): Publicly shareable content for the UT Austin MSAI program
+- [chatbot-gpt](https://github.com/gclabbe/chatbot-gpt): OpenAI API, Streamlit, and Docker
+
+## Let's connect
+
+I am open to executive roles in AI strategy, AI product development, and AI engineering leadership. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/gclabbe).
