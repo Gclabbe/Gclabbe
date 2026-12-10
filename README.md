@@ -45,8 +45,11 @@ I have led globally, on the ground and across nations.
 
 ## Learning
 
-- M.S. in Artificial Intelligence, University of Texas at Austin (expected Dec 2026)
-- Six Sigma Black Belt; Harvard Business School Leadership for Directors certification
+- M.S. in Artificial Intelligence (MSAI), University of Texas
+- Certified in Strategic Planning
+- Six Sigma Black Belt
+- Harvard Business School Leadership for Directors certification
+- Bachelor's in Telecommunications and Robotics
 
 ## Featured projects
 
