@@ -10,9 +10,9 @@ I have spent my career taking machine learning and AI from concept to production
 
 - **G10X** (2025-2026): Global Head of Technology, AI Strategy & Transformation. Set the AI-first strategy, directed a 15-person AI team, and delivered 30+ AI solutions. Led AI adoption for 200+ people and helped write the company's first AI Governance Policy.  Improved inter-service-line relationships through influence and aligned responsibilities.
 - **Vivun** (2021-2023): Team Lead, ML & AI. Productized GenAI solutions on GPT-4 and AWS, and rebuilt a natural language generation system that reached over 80% customer satisfaction.
-- **Sundance Energy** (2020-2021): Sr. Data Scientist. Led the SCADA-to-AWS migration and designed a Jetson Nano IoT system across 400 wells (estimated ~$3M/yr in savings).
+- **Sundance Energy** (2020-2021): Sr. Data Scientist. Led the SCADA-to-AWS migration.  Designed a Jetson Nano IoT system to replace legacy macro-server systems across 400 wells, saving around ~$3M/yr.
 - **Seagate** (2011-2018): Sr. Director. One of three leaders who built a new worldwide data science division (team of 45, 40+ projects in three years). Co-inventor on three U.S. patents, including a multi-sensor edge computing system.
-- **Periodic Brewing** (2014-2020): Co-founder. Grew the company to a statewide brand.  Raised $700K in Series B financing, cut operating costs 25%, and grew distribution 40%.
+- **Periodic Brewing** (2014-2020): Co-founder. Grew the company to a statewide brand.  Led financing through Series B.  After taking direct control in 2019, I cut operating costs 25%, grew distribution 40%, and managed Pb into positive cash flow.
 
 ## International leadership
 
